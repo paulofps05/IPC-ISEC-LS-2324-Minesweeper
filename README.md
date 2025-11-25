@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="./resources/ISEC.png" alt="ISEC Logo" width="500" />
+</p>
+
 # Minesweeper Game in React
 
 > **Institution:** IPC ISEC - Instituto Superior de Engenharia de Coimbra
@@ -37,4 +41,4 @@ The goal of this project was to develop a fully functional Minesweeper game. The
 *   **Paulo Soares**
 
 ## Grade
-**Final Grade:** 18.0 / 20
+**Project Grade:** 18.0 / 20

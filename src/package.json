@@ -2,6 +2,7 @@
   "name": "minesweeper-game-react",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://paulofps05.github.io/IPC-ISEC-LS-2324-Minesweeper",
   "dependencies": {
     "@testing-library/user-event": "^13.5.0",
     "react": "^18.3.1",

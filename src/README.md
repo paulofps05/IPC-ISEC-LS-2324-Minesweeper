@@ -1,7 +1,3 @@
-<p align="left">
-  <img src="../resources/ISEC.png" alt="ISEC Logo" width="500" />
-</p>
-
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
